@@ -1,0 +1,30 @@
+{
+glyphname = oacute;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = o;
+},
+{
+ref = acutecomb;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = o;
+},
+{
+ref = acutecomb;
+}
+);
+width = 620;
+}
+);
+unicode = 243;
+}

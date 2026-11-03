@@ -1,0 +1,30 @@
+{
+glyphname = Hdotbelow;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = H;
+},
+{
+ref = dotbelowcomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = H;
+},
+{
+ref = dotbelowcomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 7716;
+}

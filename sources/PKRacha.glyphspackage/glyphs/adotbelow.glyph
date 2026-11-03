@@ -1,0 +1,30 @@
+{
+glyphname = adotbelow;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = a;
+},
+{
+ref = dotbelowcomb;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = a;
+},
+{
+ref = dotbelowcomb;
+}
+);
+width = 620;
+}
+);
+unicode = 7841;
+}

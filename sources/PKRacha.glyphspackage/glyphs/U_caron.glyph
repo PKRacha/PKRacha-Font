@@ -1,0 +1,30 @@
+{
+glyphname = Ucaron;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+ref = caroncomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = U;
+},
+{
+ref = caroncomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 467;
+}

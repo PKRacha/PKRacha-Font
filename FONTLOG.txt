@@ -1,0 +1,12 @@
+PKRacha FONTLOG
+===============
+
+2026-11-03 - Version 1.000
+--------------------------
+- Renamed the family and internal font metadata to PKRacha.
+- Fixed end-of-line texture healing so a widened lowercase m does not exceed
+  its monospace advance width.
+- Simplified the build to PKRacha and PKRacha No-Ligatures outputs.
+
+PKRacha is derived from 0xProto. The original copyright notice is retained in
+LICENSE and in the font metadata.

@@ -1,0 +1,30 @@
+{
+glyphname = Udieresisgrave;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = U;
+},
+{
+ref = dieresiscomb_gravecomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = U;
+},
+{
+ref = dieresiscomb_gravecomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 475;
+}

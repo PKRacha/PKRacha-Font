@@ -1,0 +1,36 @@
+{
+glyphname = endash;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(75,350,l),
+(75,264,l),
+(545,264,l),
+(545,350,l)
+);
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(67,371,l),
+(67,239,l),
+(553,239,l),
+(553,371,l)
+);
+}
+);
+width = 620;
+}
+);
+unicode = 8211;
+}

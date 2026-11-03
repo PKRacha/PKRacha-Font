@@ -1,0 +1,36 @@
+{
+glyphname = hyphen;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+closed = 1;
+nodes = (
+(105,350,l),
+(105,264,l),
+(515,264,l),
+(515,350,l)
+);
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+closed = 1;
+nodes = (
+(95,370,l),
+(95,238,l),
+(525,238,l),
+(525,370,l)
+);
+}
+);
+width = 620;
+}
+);
+unicode = 45;
+}

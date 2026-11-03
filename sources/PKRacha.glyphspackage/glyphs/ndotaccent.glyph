@@ -1,0 +1,30 @@
+{
+glyphname = ndotaccent;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = n;
+},
+{
+ref = dotaccentcomb;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = n;
+},
+{
+ref = dotaccentcomb;
+}
+);
+width = 620;
+}
+);
+unicode = 7749;
+}

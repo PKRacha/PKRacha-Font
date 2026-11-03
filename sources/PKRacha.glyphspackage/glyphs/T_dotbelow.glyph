@@ -1,0 +1,30 @@
+{
+glyphname = Tdotbelow;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = T;
+},
+{
+ref = dotbelowcomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = T;
+},
+{
+ref = dotbelowcomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 7788;
+}

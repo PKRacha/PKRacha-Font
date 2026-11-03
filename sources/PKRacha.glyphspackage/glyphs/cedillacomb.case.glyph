@@ -1,0 +1,43 @@
+{
+glyphname = cedillacomb.case;
+layers = (
+{
+anchors = (
+{
+name = _bottom;
+pos = (310,0);
+},
+{
+name = bottom;
+pos = (310,-237);
+}
+);
+layerId = m01;
+shapes = (
+{
+ref = cedillacomb;
+}
+);
+width = 620;
+},
+{
+anchors = (
+{
+name = _bottom;
+pos = (310,0);
+},
+{
+name = bottom;
+pos = (310,-237);
+}
+);
+layerId = m002;
+shapes = (
+{
+ref = cedillacomb;
+}
+);
+width = 620;
+}
+);
+}

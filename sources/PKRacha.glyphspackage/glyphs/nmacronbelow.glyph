@@ -1,0 +1,30 @@
+{
+glyphname = nmacronbelow;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = n;
+},
+{
+ref = macronbelowcomb;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = n;
+},
+{
+ref = macronbelowcomb;
+}
+);
+width = 620;
+}
+);
+unicode = 7753;
+}

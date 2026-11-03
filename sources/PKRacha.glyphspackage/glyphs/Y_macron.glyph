@@ -1,0 +1,30 @@
+{
+glyphname = Ymacron;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = Y;
+},
+{
+ref = macroncomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = Y;
+},
+{
+ref = macroncomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 562;
+}

@@ -1,0 +1,37 @@
+{
+glyphname = dieresiscomb_gravecomb.case;
+layers = (
+{
+anchors = (
+{
+name = _top;
+pos = (310,710);
+}
+);
+layerId = m01;
+shapes = (
+{
+pos = (0,147);
+ref = dieresiscomb_gravecomb;
+}
+);
+width = 620;
+},
+{
+anchors = (
+{
+name = _top;
+pos = (310,710);
+}
+);
+layerId = m002;
+shapes = (
+{
+pos = (0,147);
+ref = dieresiscomb_gravecomb;
+}
+);
+width = 620;
+}
+);
+}

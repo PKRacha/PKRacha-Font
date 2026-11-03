@@ -1,0 +1,30 @@
+{
+glyphname = Acircumflexgrave;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = A;
+},
+{
+ref = circumflexcomb_gravecomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = A;
+},
+{
+ref = circumflexcomb_gravecomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 7846;
+}

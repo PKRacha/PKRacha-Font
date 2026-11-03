@@ -1,0 +1,32 @@
+{
+glyphname = abrevehookabove;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = a;
+},
+{
+pos = (3,0);
+ref = brevecomb_hookabovecomb;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = a;
+},
+{
+pos = (3,0);
+ref = brevecomb_hookabovecomb;
+}
+);
+width = 620;
+}
+);
+unicode = 7859;
+}

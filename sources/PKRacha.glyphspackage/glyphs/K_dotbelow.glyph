@@ -1,0 +1,30 @@
+{
+glyphname = Kdotbelow;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = K;
+},
+{
+ref = dotbelowcomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = K;
+},
+{
+ref = dotbelowcomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 7730;
+}

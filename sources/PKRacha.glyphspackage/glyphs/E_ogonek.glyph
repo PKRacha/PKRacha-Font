@@ -1,0 +1,32 @@
+{
+glyphname = Eogonek;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (134,-3);
+ref = ogonekcomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = E;
+},
+{
+pos = (140,-3);
+ref = ogonekcomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 280;
+}

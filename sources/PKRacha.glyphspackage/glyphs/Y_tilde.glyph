@@ -1,0 +1,30 @@
+{
+glyphname = Ytilde;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = Y;
+},
+{
+ref = tildecomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = Y;
+},
+{
+ref = tildecomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 7928;
+}

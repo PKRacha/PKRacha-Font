@@ -1,0 +1,30 @@
+{
+glyphname = ocircumflexgrave;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = o;
+},
+{
+ref = circumflexcomb_gravecomb;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = o;
+},
+{
+ref = circumflexcomb_gravecomb;
+}
+);
+width = 620;
+}
+);
+unicode = 7891;
+}

@@ -1,0 +1,30 @@
+{
+glyphname = dcircumflexbelow;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = d;
+},
+{
+ref = circumflexbelowcomb;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = d;
+},
+{
+ref = circumflexbelowcomb;
+}
+);
+width = 620;
+}
+);
+unicode = 7699;
+}

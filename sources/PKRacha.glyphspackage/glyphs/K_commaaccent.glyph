@@ -1,0 +1,30 @@
+{
+glyphname = Kcommaaccent;
+layers = (
+{
+layerId = m01;
+shapes = (
+{
+ref = K;
+},
+{
+ref = commaaccentcomb.case;
+}
+);
+width = 620;
+},
+{
+layerId = m002;
+shapes = (
+{
+ref = K;
+},
+{
+ref = commaaccentcomb.case;
+}
+);
+width = 620;
+}
+);
+unicode = 310;
+}
